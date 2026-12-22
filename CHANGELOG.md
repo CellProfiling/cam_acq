@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.10.2 (2026-12-22)
+
+### Bug Fixes
+
+- **ci**: Run PR title lint on pull request events
+  ([#1499](https://github.com/CellProfiling/cam_acq/pull/1499),
+  [`fe536ce`](https://github.com/CellProfiling/cam_acq/commit/fe536ce28798c8754f8cd8c6d27afdf109740387))
+
+
 ## v0.10.1 (2026-08-30)
 
 ### Bug Fixes
