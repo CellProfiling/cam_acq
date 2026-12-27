@@ -59,7 +59,7 @@ dev = [
   "ruff==0.17.3",
   "sybil==10.1.0",
   "ty==0.0.100",
-  "types-xmltodict==1.0.1.20260518",
+  "types-xmltodict==1.1.1.20261209",
 ]
 docs = [
   "furo; python_version>='3.12'",
